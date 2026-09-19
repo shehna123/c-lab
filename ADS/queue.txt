@@ -1,0 +1,95 @@
+ 1 #include<stdio.h>
+  2 int main(){
+  3 int i,n,x,ch;
+  4 printf("enter your limit: ");
+  5 scanf("%d",&n);
+  6 int queue[n];
+  7 int f=-1,r=-1;
+  8 while(1){
+  9 printf("queue operations : \n 1.enqueue \n 2.dequeue \n 3.display \n.exit \n     enter your choice :  ");
+ 10 scanf("%d",&ch);
+ 11 if(ch==1){
+ 12 if(r==n-1){
+ 13 printf("queue is full \n");
+ 14 }
+ 15 else{
+ 16     printf("enter your element : ");
+ 17     scanf("%d",&x);
+ 18     r++;
+ 19     queue[r]=x;
+ 20     if(f==-1){
+ 21       f=0;
+ 22     }
+ 23 }
+ 24 }
+ 25 else if(ch==2){
+ 26 if(f==-1 || f>r){
+ 27 printf("queue is empty \n");
+ 28 }
+ 29 else{
+ 30 printf("%d deleted\n",queue[f]);
+ 31 f++;
+ 32 }
+ 33 }
+ 34 else if(ch==3){
+ 35 if(f==-1 || f>r){
+ 36     printf("queue is empty");
+ 37 }else{
+ 38 printf("queue elements are : ");
+ 39 for(i=f;i<=r;i++){
+ 40 printf("%d  ",queue[i]);
+ 41 }
+ 42 }
+ 43 }
+ 44 else if(ch==4){
+ 45 break;
+ 46 }
+ 47 else{
+ 48     printf("enter a valid input");
+ 49 }
+ 50 }
+ 51 return 0;
+ 52 }
+output
+enter your limit: 5
+queue operations :
+ 1.enqueue
+ 2.dequeue
+ 3.display
+.exit
+ enter your choice :  1
+enter your element : 6
+queue operations :
+ 1.enqueue
+ 2.dequeue
+ 3.display
+.exit
+ enter your choice :  1
+enter your element : 4
+queue operations :
+ 1.enqueue
+ 2.dequeue
+ 3.display
+.exit
+ enter your choice :  1
+enter your element : 7
+queue operations :
+ 1.enqueue
+ 2.dequeue
+ 3.display
+.exit
+ enter your choice :  2
+6 deleted
+queue operations :
+ 1.enqueue
+ 2.dequeue
+ 3.display
+.exit
+ enter your choice :  3
+queue elements are : 4  7  queue operations :
+ 1.enqueue
+ 2.dequeue
+ 3.display
+.exit
+ enter your choice :  4
+
