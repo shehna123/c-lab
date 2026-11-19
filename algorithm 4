@@ -1,0 +1,140 @@
+Algorithm for Singly Linked List Operations in C
+Step 1: Start
+
+Step 2: Create a node structure
+
+Declare an integer variable data.
+
+Declare a pointer next to store the address of the next node.
+
+Step 3: Create a new node
+
+Allocate memory using malloc().
+
+Store the given data in the node.
+
+Set next = NULL.
+
+Step 4: Display the menu
+
+Show the following operations:
+
+Insert at beginning
+
+Insert at end
+
+Insert at a given position
+
+Delete at beginning
+
+Delete at end
+
+Delete at a given position
+
+Display linked list
+
+Exit
+
+Step 5: Perform the operation based on the user's choice.
+
+1. Insert at Beginning
+Create a new node.
+
+Set the new node's next pointer to the current head.
+
+Make the new node the head.
+
+Stop.
+
+2. Insert at End
+Create a new node.
+
+If the list is empty, make the new node the head.
+
+Otherwise, traverse to the last node.
+
+Connect the last node to the new node.
+
+Stop.
+
+3. Insert at a Given Position
+Read the data and position.
+
+If the position is less than 1, display an invalid position message.
+
+If the position is 1, insert at the beginning.
+
+Otherwise, traverse to the node before the required position.
+
+If the position is out of range, display a message.
+
+Create a new node.
+
+Adjust the links and insert the new node.
+
+Stop.
+
+4. Delete at Beginning
+Check whether the list is empty.
+
+If empty, display a message.
+
+Otherwise, store the head in a temporary pointer.
+
+Move the head to the next node.
+
+Free the deleted node.
+
+Stop.
+
+5. Delete at End
+Check whether the list is empty.
+
+If empty, display a message.
+
+If only one node exists, delete it and set head to NULL.
+
+Otherwise, traverse to the second-last node.
+
+Delete the last node using free().
+
+Set the second-last node's next pointer to NULL.
+
+Stop.
+
+6. Delete at a Given Position
+Read the position.
+
+Check whether the list is empty.
+
+If the position is less than 1, display an invalid position message.
+
+If the position is 1, delete the first node.
+
+Otherwise, traverse to the node before the required position.
+
+If the position is out of range, display a message.
+
+Delete the required node using free().
+
+Adjust the links.
+
+Stop.
+
+7. Display Linked List
+Check whether the list is empty.
+
+If empty, display "List is empty".
+
+Otherwise, start from the head.
+
+Print each node's data until NULL is reached.
+
+Stop.
+
+8. Exit
+1. Terminate the program.
+
+Step 6: Repeat the menu until the user selects Exit.
+
+Step 7: Stop.
